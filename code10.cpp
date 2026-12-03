@@ -1,3 +1,7 @@
+//Define a class named VOLUME consisting of the following members: 
+//i)  r,r1,h,v: of type float under private visibility label. //ii) Define a parameterized constructor to initialize data member “r”  
+//iii) Define a parameterized constructor to initialize data members “r1” & “h”. 
+//iv) Display(): to display Volume of sphere (v=4/3πr3) and volume of cylinder (v=πr2h) 
 #include <iostream>
 using namespace std;
 class VOLUME
