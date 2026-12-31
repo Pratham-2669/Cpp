@@ -16,7 +16,7 @@ class FIBO
         int c;
         int i=1, a=0, b=1;
         cout<<a<<" "<<b;
-        while(i<=n-2)
+        while(i<=n-2)//first two are already printed a and b, thats why n-2
         {
             c=a+b;
             cout<<" "<<c;
